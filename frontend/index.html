@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gig Benefits Bridge</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-950 text-gray-100">
+  <header class="border-b border-gray-800">
+    <div class="max-w-3xl mx-auto px-4 py-4 flex items-center justify-between">
+      <h1 class="text-xl font-semibold">Gig Benefits Bridge</h1>
+      <nav class="space-x-3 text-sm">
+        <a href="#earnings" class="text-gray-400">Earnings</a>
+        <a href="#savings" class="text-gray-400">Savings</a>
+        <a href="#benefits" class="text-gray-400">Benefits</a>
+        <a href="#loans" class="text-gray-400">Loans</a>
+      </nav>
+    </div>
+  </header>
+  <main class="max-w-3xl mx-auto px-4 py-6 space-y-6">
+    <section id="auth" class="space-y-2">
+      <h2 class="text-lg font-medium">Account</h2>
+      <div class="flex gap-2">
+        <input id="email" type="email" placeholder="Email" class="w-full rounded bg-gray-900 border border-gray-800 px-3 py-2" />
+        <input id="password" type="password" placeholder="Password" class="w-full rounded bg-gray-900 border border-gray-800 px-3 py-2" />
+      </div>
+      <div class="flex gap-2">
+        <button id="register" class="rounded bg-blue-600 px-3 py-2 text-sm">Register</button>
+        <button id="login" class="rounded bg-gray-800 px-3 py-2 text-sm">Login</button>
+      </div>
+    </section>
+    <section id="earnings" class="space-y-2">
+      <h2 class="text-lg font-medium">Earnings</h2>
+      <div class="grid gap-2 md:grid-cols-4">
+        <input id="source" placeholder="Platform" class="rounded bg-gray-900 border border-gray-800 px-3 py-2" />
+        <input id="amount" type="number" step="0.01" placeholder="Amount" class="rounded bg-gray-900 border border-gray-800 px-3 py-2" />
+        <input id="date" type="datetime-local" class="rounded bg-gray-900 border border-gray-800 px-3 py-2" />
+        <button id="addEarning" class="rounded bg-green-700 px-3 py-2 text-sm">Add</button>
+      </div>
+      <pre id="earningsList" class="rounded bg-gray-900/60 p-3 text-sm text-gray-300"></pre>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

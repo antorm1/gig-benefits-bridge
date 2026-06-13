@@ -1,0 +1,18 @@
+app = "gig-benefits-bridge"
+primary_region = "fra"
+kill_signal = "SIGINT"
+kill_timeout = 5
+processes = ["web"]
+[env]
+PORT = "8080"
+[mounts]
+source = "gbb_data"
+destination = "/data"
+[build]
+dockerfile = "./docker/Dockerfile"
+[http_service]
+internal_port = 8080
+force_https = true
+auto_stop_machines = "stop"
+auto_start_machines = true
+min_machines_running = 0
